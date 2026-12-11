@@ -1,0 +1,14 @@
+# AI skills
+.claude/
+
+# build
+dist/
+*.tsbuildinfo
+
+# tests coverage
+coverage/
+
+# environment
+.env
+.env.*
+!.env.example
